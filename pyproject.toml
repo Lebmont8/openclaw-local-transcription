@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openclaw-local-transcription"
+version = "1.0.0"
+description = "Local faster-whisper CLI for OpenClaw audio transcription"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["faster-whisper>=1.1,<2"]
+
+[project.scripts]
+openclaw-local-transcription = "transcribe_media:main"
+
+[tool.setuptools]
+py-modules = ["transcribe_media"]
